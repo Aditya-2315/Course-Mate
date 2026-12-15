@@ -1,0 +1,138 @@
+Deep Learning Notes
+
+1. Introduction
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to model complex patterns in data. It is especially powerful for tasks involving large datasets such as image recognition, natural language processing, and speech recognition.
+
+2. Neural Networks Basics
+
+* A neural network consists of layers:
+    * Input Layer
+    * Hidden Layers
+    * Output Layer
+* Each layer contains neurons (nodes).
+* Neurons apply weights and biases, followed by an activation function.
+
+Common Activation Functions
+
+* ReLU (Rectified Linear Unit)
+* Sigmoid
+* Tanh
+* Softmax (used in classification output)
+
+3. Forward and Backward Propagation
+
+* Forward Propagation: Data passes through the network to generate output.
+* Loss Function: Measures error between predicted and actual output.
+* Backward Propagation: Updates weights using gradients to minimize loss.
+* Optimization Algorithms:
+    * Gradient Descent
+    * Adam
+    * RMSprop
+
+4. Types of Neural Networks
+
+4.1 Feedforward Neural Network (FNN)
+
+* Simplest type
+* Data flows in one direction
+
+4.2 Convolutional Neural Networks (CNN)
+
+* Used for image processing
+* Key components:
+    * Convolution layers
+    * Pooling layers
+    * Feature maps
+
+4.3 Recurrent Neural Networks (RNN)
+
+* Used for sequential data
+* Maintains memory of previous inputs
+* Variants:
+    * LSTM (Long Short-Term Memory)
+    * GRU (Gated Recurrent Unit)
+
+4.4 Transformers
+
+* Used in modern NLP tasks
+* Based on attention mechanisms
+* More efficient than RNNs for long sequences
+
+5. Loss Functions
+
+* Mean Squared Error (Regression)
+* Binary Cross Entropy (Binary Classification)
+* Categorical Cross Entropy (Multi-class Classification)
+
+6. Overfitting and Regularization
+
+* Overfitting: Model performs well on training data but poorly on new data
+* Techniques to prevent:
+    * Dropout
+    * L1/L2 Regularization
+    * Data Augmentation
+    * Early Stopping
+
+7. Training Process
+
+1. Initialize model parameters
+2. Perform forward pass
+3. Compute loss
+4. Backpropagate errors
+5. Update weights
+6. Repeat for multiple epochs
+
+8. Hyperparameters
+
+* Learning rate
+* Batch size
+* Number of layers
+* Number of neurons
+* Epochs
+
+9. Evaluation Metrics
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC
+
+10. Applications of Deep Learning
+
+* Computer Vision (image classification, object detection)
+* Natural Language Processing (chatbots, translation)
+* Speech Recognition
+* Recommendation Systems
+* Autonomous Vehicles
+
+11. Advantages
+
+* Handles large and complex data
+* High accuracy in many tasks
+* Automatic feature extraction
+
+12. Limitations
+
+* Requires large datasets
+* High computational cost
+* Less interpretable (black-box nature)
+
+13. Tools and Frameworks
+
+* TensorFlow
+* PyTorch
+* Keras
+* Hugging Face Transformers
+
+14. Key Concepts to Remember
+
+* Gradient descent is core to learning
+* More data usually improves performance
+* Model tuning is essential
+* Evaluation on unseen data is critical
+
+15. Summary
+
+Deep Learning enables machines to learn hierarchical representations of data. It powers many modern AI systems and continues to evolve rapidly with new architectures like transformers.
